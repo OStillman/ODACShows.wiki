@@ -14,12 +14,12 @@ From the Database (referencing the LiveShows table) this Class will pull the rec
 
 ```json    {
         "Planner" {
-            Shows {[
-                "id": xxx,
-                "name": xxx,
-                "channel": xxx,
-                "series": xxx,
-                "episode": xxx
+            "Shows" {[
+                "id": "xx",
+                "name": "xx",
+                "channel": "xx",
+                "series": "xx",
+                "episode": "xx"
             ]}
         }
     }
@@ -34,19 +34,20 @@ Initally, it fetches the On Demand shows by calling the ODShows table.
 
 This, much like above, will then be formatted into appropriate JSON using the following template:
 
-`    {`
-        `"Planner" {`
-            `Shows {[`
-                `"id": xxx,`
-                `"name": xxx,`
-                `"watching": Y/N,`
-                `"channel": xxx,`
-                `"series": xxx,`
-                `"episode": xxx`
-                `"tags": [xx,xx,xx]`
-            `]}`
-        `}`
-    `}`
+```json    {
+        "Planner" {
+            "Shows" {[
+                "id": "xx",
+                "name": "xx",
+                "watching": "Y/N",
+                "channel": "xx",
+                "series": "xx",
+                "episode": "xx"
+                "tags": ["xx","xx","xx"]
+            ]}
+        }
+    }
+```
     
     
 Note the diffrences here include:
