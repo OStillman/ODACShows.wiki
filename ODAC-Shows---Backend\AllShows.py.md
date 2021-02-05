@@ -12,7 +12,7 @@ This file is referenced during the following operations:
 
 From the Database (referencing the LiveShows table) this Class will pull the records into a JSON formatted output with the following template:
 
-`    {
+```json    {
         "Planner" {
             Shows {[
                 "id": xxx,
@@ -22,7 +22,8 @@ From the Database (referencing the LiveShows table) this Class will pull the rec
                 "episode": xxx
             ]}
         }
-    }`
+    }
+```
    
    
 ## GetAllODShows
