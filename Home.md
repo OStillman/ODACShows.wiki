@@ -6,7 +6,7 @@ This project is currently in very early days! I've used this internally for arou
 
 Look how easy it is to use:
 
-    (I'll Populate this later...)
+- (I'll Populate this later...)
 
 ## Features
 
