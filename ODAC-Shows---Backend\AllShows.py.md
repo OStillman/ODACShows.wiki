@@ -12,17 +12,17 @@ This file is referenced during the following operations:
 
 From the Database (referencing the LiveShows table) this Class will pull the records into a JSON formatted output with the following template:
 
-`    {`
-        `"Planner" {`
-            `Shows {[`
-                `"id": xxx,`
-                `"name": xxx,`
-                `"channel": xxx,`
-                `"series": xxx,`
-                `"episode": xxx`
-            `]}`
-        `}`
-    `}`
+`    {
+        "Planner" {
+            Shows {[
+                "id": xxx,
+                "name": xxx,
+                "channel": xxx,
+                "series": xxx,
+                "episode": xxx
+            ]}
+        }
+    }`
    
    
 ## GetAllODShows
