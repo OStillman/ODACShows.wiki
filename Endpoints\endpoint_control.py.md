@@ -23,3 +23,19 @@ Live/Search is used to search for the live show the user has entered.
 It takes in, via POST, the name of the show, plus the service it belongs to. Here, the service will be the Freesat equivalent service number derived from their TV Guide API. 
 
 The SearchShows class will handle the searching of each day for the show, the user simply selects the Channel and enters the name of the show they wish to enter into the show planner. 
+
+## Endpoint: /live
+
+The Live endpoint is used for adding and removing live shows. In order to carry this out, there are two methods in use; POST for adding a new live show and DELETE for deleting a pre-created show from the database. 
+
+This is an enhanced endpoint which depreciated the /add endpoint.
+
+### Method: POST
+
+This function begins by fetching using the selected event ID and service from the UI and using it to search for the full show details associated with the show. Once found, the AddLiveShow class is used to prepare the format ready for saving to DB, followed by fetching the channels associated with the live show. 
+
+If this wasn't to work, success would be turned to false and a HTTP 400 response will be sent back to the UI for an appropriate response to the user. The show being found will return a HTTP 201 to signify the addition. 
+
+### Method: DELETE
+
+Using the Live Show ID, the user's requested LiveShow will be removed from the database using the Database class DeleteLiveShow.
