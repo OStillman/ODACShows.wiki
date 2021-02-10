@@ -45,3 +45,22 @@ Using the Live Show ID, the user's requested LiveShow will be removed from the d
 Live Today is invoked via a CRON/Systemd Job which runs through the shows stored in the LiveShows Table, and checks whether they are on, and the next episode/series. 
 
 If they are, they will be added to the TodayShows table ready for display to the user on the main app page
+
+## Endpoint: /od
+
+OD (short for On Demand) is used to control On Demand Show integrations. 
+
+### Method: POST
+
+As expected, this method allows for the addition of a new On Demand show into the database. 
+
+This method will gather the JSON data and send it to ShowsDB.AddODShow - this being a simpler class call than the Live shows equivalent as the data can be entered near-to identical to how the user has provided the data. 
+
+### Method: PUT
+
+PUT allows for the updating of an On Demand show. This uses the Progress class within ShowsDB and will update the show on series, episode and if they are watching/not watching it currently
+
+### Method: DELETE
+A simple method to delete the show they have selected
+
+This deletes using the ShowID from the database
