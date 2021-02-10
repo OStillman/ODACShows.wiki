@@ -39,3 +39,9 @@ If this wasn't to work, success would be turned to false and a HTTP 400 response
 ### Method: DELETE
 
 Using the Live Show ID, the user's requested LiveShow will be removed from the database using the Database class DeleteLiveShow.
+
+## Endpoint: /live/today
+
+Live Today is invoked via a CRON/Systemd Job which runs through the shows stored in the LiveShows Table, and checks whether they are on, and the next episode/series. 
+
+If they are, they will be added to the TodayShows table ready for display to the user on the main app page
