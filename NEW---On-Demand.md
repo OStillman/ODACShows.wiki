@@ -17,11 +17,11 @@ Endpoint Use: To Add a new On Demand Show
 
 Requires a JSON Formatted request like the following:
 
-{
-    "name": "Test Show",  
-    "service": 12,  
-    "watching": "N",  
-    "episode": 0,  
-    "series": 0,  
-    "tags": ["Easy"]  
-}
+{  
+    "name": "Test Show", //Fre Text Name  
+    "service": 12,  //Selected from the ID of the service/channel desired. MUST be an OD channel
+    "watching": "N",  // Y N
+    "episode": 0,  //Number
+    "series": 0,   // Number
+    "tags": ["Easy"]  //Tags are text based, dependant on the tag name the user desires
+}  
