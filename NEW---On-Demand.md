@@ -19,9 +19,9 @@ Requires a JSON Formatted request like the following:
 
 {  
     "name": "Test Show", //Fre Text Name  
-    "service": 12,  //Selected from the ID of the service/channel desired. MUST be an OD channel
-    "watching": "N",  // Y N
-    "episode": 0,  //Number
-    "series": 0,   // Number
-    "tags": ["Easy"]  //Tags are text based, dependant on the tag name the user desires
+    "service": 12,  //Selected from the ID of the service/channel desired. MUST be an OD channel  
+    "watching": "N",  // Y N  
+    "episode": 0,  //Number  
+    "series": 0,   // Number  
+    "tags": ["Easy"]  //Tags are text based, dependant on the tag name the user desires  
 }  
