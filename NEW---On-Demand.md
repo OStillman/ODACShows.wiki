@@ -29,4 +29,4 @@ Requires a JSON Formatted request like the following:
 Error Responses: 401 (Bad Request)
 
 - Service has not yet been created - User needs to add the service prior to adding a show to it
-- Service is not an OD service, rather a live tv service. Therefore, can't be added
+- Service is not an OD service, rather a live tv service. Therefore, show can't be added as an OD show
