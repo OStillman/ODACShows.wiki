@@ -24,4 +24,9 @@ Requires a JSON Formatted request like the following:
     "episode": 0,  //Number  
     "series": 0,   // Number  
     "tags": ["Easy"]  //Tags are text based, dependant on the tag name the user desires  
-}  
+}
+
+Error Responses: 401 (Bad Request)
+
+- Service has not yet been created - User needs to add the service prior to adding a show to it
+- Service is not an OD service, rather a live tv service. Therefore, can't be added
