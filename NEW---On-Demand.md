@@ -7,7 +7,11 @@
 
 ### GET
 
-Response = 204 No Content
+Response = 200
+
+Parameters:
+- To Search for a Specific Show, pass the show ID via the URL with a paramter e.g. /od?show=1
+- To Request ALL OD Shows, remove show paramter from URL
 
 ### POST
 
