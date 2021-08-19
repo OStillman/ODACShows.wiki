@@ -49,3 +49,12 @@ Error Responses: 401 (Bad Request)
 
 - Service has not yet been created - User needs to add the service prior to adding a show to it
 - Service is not an OD service, rather a live tv service. Therefore, show can't be added as an OD show
+
+
+### Deletion
+
+- Send a HTTP Delete referencing the show you wish to delete via the parameter show e.g. ?show=1
+
+Response:
+- 204 No Content - Deletion is Successful
+- 400 Bad Request - Deletion was unsuccessful, view the Error Message
