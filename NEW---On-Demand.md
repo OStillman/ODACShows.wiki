@@ -13,6 +13,21 @@ Parameters:
 - To Search for a Specific Show, pass the show ID via the URL with a paramter e.g. /od?show=1
 - To Request ALL OD Shows, remove show paramter from URL
 
+Response will be sent in the following format - replace od_show with od_shows if requesting all shows from server:
+
+{  
+    "od_show": [  
+        {  
+            "episode": 0,  
+            "id": 12,  
+            "name": "Test Show 1",  
+            "series": 0,  
+            "service": "1",  
+            "watching": "N"  
+        }  
+    ]  
+}  
+
 ### POST
 
 Response Expected = 201 Show Added
